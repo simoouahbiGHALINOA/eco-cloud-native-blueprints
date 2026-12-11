@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-cloud-native-blueprints",
+  "iv": "rDnS4FmAVE1D9nCb",
+  "authTag": "auNr1QjjgxKPgTnt4Dz8zQ",
+  "ciphertext": "RjXg8Qg5CmPQ7zU_7JllahhUX5mQtjbmcPb6Ukiei2ku4V3mWX-Sfd3bVHMqQ_cIpj3GwNiyQQlS86JbwUDmkUeoqFoBHhRcLMZrNZLRsMjw1ciUJoaddP3sSaZPGnCZmfofslSVBmMZOMjSzAnCVqaf06qKOXxLKYiSEimbPfnkvnbLN_bQxCyjYeJ4IkK99skx0Qas-tZRsF2H1d-uFhNvfPzYwyc6lksEp8EZ7sshHrZiHQKbVnQBslCYTpe0uEuy4EEmpmSLEQfas5_WspPHtfFlqZi8IHLE3FFhQvM6Qd6o6b03n7A0J8UyWGzgiSFRlJTiPKyuoANXAA2yKghb7nFquFEzenpNQCt4C7WPSed8eBk4CWZ8g4TtfEUzuRGvkFkMIX_OfjUG8YNLqDzu0Sygmgk-TOoRnaf8ZTJL5KMBJ8jfIlkeq_3YrZCSnJP9K6hp-FW-4FLBApjWMbAfm1jIXLpyK-ev6YuJ51OvPJKfOHBMJM66bkKQw6vF4V8sIHjvWbifVWjRpvjveNfqR_C2kqby509ALVyQdULRVKlrfbZ1UrGz4hSF6xDRABqoDa_BSvnO2AayhWdPuOrQKsnSCc96MAQBHCePqN-bB5DY6_KrQUvllxs8dO8vx6uXPhn64o3Lse-oHqKqBJinrn1CX7vSXjN4YFbvS6NSMjKDGWD2A5GDU1tPQFp1RjByDLwbhZotQpc6ildPToAfr2cpwd5ekHr6LQRqs-IVaSgb8ehOuJTJl2-tOYugpEMnNaH-HA",
+  "encryptedAt": "2026-12-11T05:31:12.193Z"
+}
