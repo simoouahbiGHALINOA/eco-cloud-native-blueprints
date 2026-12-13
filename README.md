@@ -440,13 +440,13 @@ NEXT to: Ghali and Noa
 <!-- Account verification: simoouahbiGHALINOA -->
 
 <!-- ECO-SYS PROFILE START -->
-## ☁️ 🐳 🧩 💡 🧰 🥒 🐺 Cloud Native Blueprints
+## ☁️ Cloud Native Blueprints
 
-**About:** Cloud Native Blueprints is an ECO-SYS project concept for Cloud and system architecture, documented in a dedicated repository.
+**About 🐳:** Cloud Native Blueprints is an ECO-SYS project concept for 🧩 Cloud and system architecture, documented in a dedicated repository.
 
-🔗 **Website:** [https://simoouahbighalinoa.github.io/eco-cloud-native-blueprints/](https://simoouahbighalinoa.github.io/eco-cloud-native-blueprints/)
+💡 **Website:** [https://simoouahbighalinoa.github.io/eco-cloud-native-blueprints/](https://simoouahbighalinoa.github.io/eco-cloud-native-blueprints/)
 
-💻 **Contribute:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests.
+**Contribute 🧰:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests. 🥒
 
-✨ **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+🐺 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
 <!-- ECO-SYS PROFILE END -->
